@@ -1,0 +1,32 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+# API密钥和环境变量
+.env
+
+# Python虚拟环境
+.venv/
+venv/
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 本地SQLite数据库
+tickets.db
+*.db-journal
+
+# 本地日志
+logs/
+*.log
+
+# Streamlit本地密钥
+.streamlit/secrets.toml
+
+# 编辑器配置
+.vscode/
+.idea/
+
+# 系统临时文件
+.DS_Store
+Thumbs.db
